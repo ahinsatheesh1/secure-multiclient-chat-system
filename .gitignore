@@ -1,0 +1,33 @@
+# ── Build artefacts ────────────────────────────────────────────────────────────
+build/
+*.o
+*.a
+*.d
+
+# ── Compiled binaries ──────────────────────────────────────────────────────────
+server/chat_server
+client/chat_client
+
+# ── Runtime logs & persistent data (generated at runtime) ─────────────────────
+logs/server.log
+logs/chat_history.log
+logs/users.db
+
+# Keep the logs/ directory itself tracked
+!logs/.gitkeep
+
+# ── Editor / IDE artefacts ────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── GCC dependency files ──────────────────────────────────────────────────────
+*.d
+
+# ── Clangd / compile_commands ─────────────────────────────────────────────────
+compile_commands.json
+.cache/

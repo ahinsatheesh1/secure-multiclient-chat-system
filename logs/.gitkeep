@@ -1,0 +1,2 @@
+# This file keeps the logs/ directory tracked by git.
+# Actual log files (*.log, users.db) are listed in .gitignore.
